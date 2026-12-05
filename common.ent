@@ -169,7 +169,7 @@
 <!ENTITY url.tcl "https://www.tcl-lang.org">
 <!ENTITY url.perl "https://perl.com">
 <!ENTITY url.gcc "https://gcc.gnu.org">
-<!ENTITY url.vstudio "https:/visualstudio.microsoft.com/">
+<!ENTITY url.vstudio "https://visualstudio.microsoft.com/">
 <!ENTITY url.boost "https://boost.org">
 <!ENTITY url.boost.windows.download "https://sourceforge.net/projects/boost/files/boost-binaries/">
 <!ENTITY url.boost.getting.started "https://boost.org/doc/user-guide/getting-started.html">
